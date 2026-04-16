@@ -1,0 +1,12 @@
+{
+  "open_positions": {
+    "OGNUSD": {
+      "entry_price": 0.02044,
+      "entry_close": 0.02045,
+      "entry_time": "2026-03-28T18:53:02.002024+00:00",
+      "bars_held": 0,
+      "entry_proba": 0.8076
+    }
+  },
+  "last_retrain": "2026-03-28T17:59:35.000798+00:00"
+}

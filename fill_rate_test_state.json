@@ -1,0 +1,625 @@
+{
+  "pending": {
+    "LTCUSD": {
+      "symbol": "LTCUSD",
+      "order_id": "PAPER-211424",
+      "limit_price": 55.13,
+      "mid_price": 55.14,
+      "dip_pct": 0.000181,
+      "spread_frac": 0.000363,
+      "bars_waited": 2
+    },
+    "BCHUSD": {
+      "symbol": "BCHUSD",
+      "order_id": "PAPER-211425",
+      "limit_price": 440.41,
+      "mid_price": 440.495,
+      "dip_pct": 0.000193,
+      "spread_frac": 0.000386,
+      "bars_waited": 2
+    },
+    "TRXUSD": {
+      "symbol": "TRXUSD",
+      "order_id": "PAPER-211426",
+      "limit_price": 0.327188,
+      "mid_price": 0.3272165,
+      "dip_pct": 8.7e-05,
+      "spread_frac": 0.000174,
+      "bars_waited": 2
+    },
+    "XLMUSD": {
+      "symbol": "XLMUSD",
+      "order_id": "PAPER-211427",
+      "limit_price": 0.157681,
+      "mid_price": 0.157701,
+      "dip_pct": 0.000127,
+      "spread_frac": 0.000254,
+      "bars_waited": 2
+    },
+    "KASUSD": {
+      "symbol": "KASUSD",
+      "order_id": "PAPER-211428",
+      "limit_price": 0.03317,
+      "mid_price": 0.033175,
+      "dip_pct": 0.000151,
+      "spread_frac": 0.000301,
+      "bars_waited": 2
+    },
+    "SHIBUSD": {
+      "symbol": "SHIBUSD",
+      "order_id": "PAPER-211435",
+      "limit_price": 5.95e-06,
+      "mid_price": 5.955e-06,
+      "dip_pct": 0.00084,
+      "spread_frac": 0.001679,
+      "bars_waited": 2
+    },
+    "HBARUSD": {
+      "symbol": "HBARUSD",
+      "order_id": "PAPER-211439",
+      "limit_price": 0.0871,
+      "mid_price": 0.087105,
+      "dip_pct": 5.7e-05,
+      "spread_frac": 0.000115,
+      "bars_waited": 2
+    },
+    "VVVUSD": {
+      "symbol": "VVVUSD",
+      "order_id": "PAPER-211442",
+      "limit_price": 8.608,
+      "mid_price": 8.6115,
+      "dip_pct": 0.000406,
+      "spread_frac": 0.000813,
+      "bars_waited": 2
+    },
+    "DOTUSD": {
+      "symbol": "DOTUSD",
+      "order_id": "PAPER-211447",
+      "limit_price": 1.18,
+      "mid_price": 1.18005,
+      "dip_pct": 4.2e-05,
+      "spread_frac": 8.5e-05,
+      "bars_waited": 2
+    },
+    "XCNUSD": {
+      "symbol": "XCNUSD",
+      "order_id": "PAPER-211450",
+      "limit_price": 0.00469,
+      "mid_price": 0.004695,
+      "dip_pct": 0.001065,
+      "spread_frac": 0.00213,
+      "bars_waited": 2
+    },
+    "PRIMEUSD": {
+      "symbol": "PRIMEUSD",
+      "order_id": "PAPER-211451",
+      "limit_price": 0.311,
+      "mid_price": 0.3125,
+      "dip_pct": 0.0048,
+      "spread_frac": 0.0096,
+      "bars_waited": 2
+    },
+    "UNIUSD": {
+      "symbol": "UNIUSD",
+      "order_id": "PAPER-211452",
+      "limit_price": 3.222,
+      "mid_price": 3.223,
+      "dip_pct": 0.00031,
+      "spread_frac": 0.000621,
+      "bars_waited": 2
+    },
+    "BNBUSD": {
+      "symbol": "BNBUSD",
+      "order_id": "PAPER-211453",
+      "limit_price": 622.61,
+      "mid_price": 622.685,
+      "dip_pct": 0.00012,
+      "spread_frac": 0.000241,
+      "bars_waited": 2
+    },
+    "NEARUSD": {
+      "symbol": "NEARUSD",
+      "order_id": "PAPER-211454",
+      "limit_price": 1.409,
+      "mid_price": 1.4095,
+      "dip_pct": 0.000355,
+      "spread_frac": 0.000709,
+      "bars_waited": 2
+    },
+    "CRVUSD": {
+      "symbol": "CRVUSD",
+      "order_id": "PAPER-211456",
+      "limit_price": 0.2225,
+      "mid_price": 0.22255,
+      "dip_pct": 0.000225,
+      "spread_frac": 0.000449,
+      "bars_waited": 2
+    },
+    "CHZUSD": {
+      "symbol": "CHZUSD",
+      "order_id": "PAPER-211458",
+      "limit_price": 0.04188,
+      "mid_price": 0.041905,
+      "dip_pct": 0.000597,
+      "spread_frac": 0.001193,
+      "bars_waited": 2
+    },
+    "LDOUSD": {
+      "symbol": "LDOUSD",
+      "order_id": "PAPER-211459",
+      "limit_price": 0.376,
+      "mid_price": 0.3765,
+      "dip_pct": 0.001328,
+      "spread_frac": 0.002656,
+      "bars_waited": 2
+    },
+    "ZROUSD": {
+      "symbol": "ZROUSD",
+      "order_id": "PAPER-211460",
+      "limit_price": 1.955,
+      "mid_price": 1.956,
+      "dip_pct": 0.000511,
+      "spread_frac": 0.001022,
+      "bars_waited": 2
+    },
+    "ATOMUSD": {
+      "symbol": "ATOMUSD",
+      "order_id": "PAPER-211461",
+      "limit_price": 1.7653,
+      "mid_price": 1.7659,
+      "dip_pct": 0.00034,
+      "spread_frac": 0.00068,
+      "bars_waited": 2
+    },
+    "XBTUSD": {
+      "symbol": "XBTUSD",
+      "order_id": "PAPER-211466",
+      "limit_price": 74809.2,
+      "mid_price": 74809.25,
+      "dip_pct": 1e-06,
+      "spread_frac": 1e-06,
+      "bars_waited": 1
+    },
+    "AVAXUSD": {
+      "symbol": "AVAXUSD",
+      "order_id": "PAPER-211479",
+      "limit_price": 9.43,
+      "mid_price": 9.435,
+      "dip_pct": 0.00053,
+      "spread_frac": 0.00106,
+      "bars_waited": 1
+    },
+    "XDCUSD": {
+      "symbol": "XDCUSD",
+      "order_id": "PAPER-211482",
+      "limit_price": 0.03148,
+      "mid_price": 0.031495,
+      "dip_pct": 0.000476,
+      "spread_frac": 0.000953,
+      "bars_waited": 1
+    },
+    "AKTUSD": {
+      "symbol": "AKTUSD",
+      "order_id": "PAPER-211488",
+      "limit_price": 0.4793,
+      "mid_price": 0.4796,
+      "dip_pct": 0.000626,
+      "spread_frac": 0.001251,
+      "bars_waited": 1
+    },
+    "QNTUSD": {
+      "symbol": "QNTUSD",
+      "order_id": "PAPER-211491",
+      "limit_price": 74.22,
+      "mid_price": 74.24,
+      "dip_pct": 0.000269,
+      "spread_frac": 0.000539,
+      "bars_waited": 1
+    },
+    "GHSTUSD": {
+      "symbol": "GHSTUSD",
+      "order_id": "PAPER-211504",
+      "limit_price": 0.0833,
+      "mid_price": 0.0838,
+      "dip_pct": 0.005967,
+      "spread_frac": 0.011933,
+      "bars_waited": 1
+    },
+    "SHXUSD": {
+      "symbol": "SHXUSD",
+      "order_id": "PAPER-211505",
+      "limit_price": 0.005084,
+      "mid_price": 0.0050845,
+      "dip_pct": 9.8e-05,
+      "spread_frac": 0.000197,
+      "bars_waited": 1
+    },
+    "SKRUSD": {
+      "symbol": "SKRUSD",
+      "order_id": "PAPER-211508",
+      "limit_price": 0.016492,
+      "mid_price": 0.016501,
+      "dip_pct": 0.000545,
+      "spread_frac": 0.001091,
+      "bars_waited": 1
+    },
+    "TRUMPUSD": {
+      "symbol": "TRUMPUSD",
+      "order_id": "PAPER-211509",
+      "limit_price": 2.935,
+      "mid_price": 2.9355,
+      "dip_pct": 0.00017,
+      "spread_frac": 0.000341,
+      "bars_waited": 1
+    },
+    "ICNTUSD": {
+      "symbol": "ICNTUSD",
+      "order_id": "PAPER-211511",
+      "limit_price": 0.3418,
+      "mid_price": 0.34235,
+      "dip_pct": 0.001607,
+      "spread_frac": 0.003213,
+      "bars_waited": 1
+    },
+    "ETHUSD": {
+      "symbol": "ETHUSD",
+      "order_id": "PAPER-211522",
+      "limit_price": 2359.45,
+      "mid_price": 2359.455,
+      "dip_pct": 2e-06,
+      "spread_frac": 4e-06,
+      "bars_waited": 0
+    },
+    "SOLUSD": {
+      "symbol": "SOLUSD",
+      "order_id": "PAPER-211523",
+      "limit_price": 84.88,
+      "mid_price": 84.885,
+      "dip_pct": 5.9e-05,
+      "spread_frac": 0.000118,
+      "bars_waited": 0
+    },
+    "XRPUSD": {
+      "symbol": "XRPUSD",
+      "order_id": "PAPER-211524",
+      "limit_price": 1.3919,
+      "mid_price": 1.39199,
+      "dip_pct": 6.5e-05,
+      "spread_frac": 0.000129,
+      "bars_waited": 0
+    },
+    "XDGUSD": {
+      "symbol": "XDGUSD",
+      "order_id": "PAPER-211525",
+      "limit_price": 0.0948393,
+      "mid_price": 0.0948477,
+      "dip_pct": 8.9e-05,
+      "spread_frac": 0.000177,
+      "bars_waited": 0
+    },
+    "TAOUSD": {
+      "symbol": "TAOUSD",
+      "order_id": "PAPER-211527",
+      "limit_price": 241.4834,
+      "mid_price": 241.51035,
+      "dip_pct": 0.000112,
+      "spread_frac": 0.000223,
+      "bars_waited": 0
+    },
+    "ADAUSD": {
+      "symbol": "ADAUSD",
+      "order_id": "PAPER-211528",
+      "limit_price": 0.245753,
+      "mid_price": 0.245768,
+      "dip_pct": 6.1e-05,
+      "spread_frac": 0.000122,
+      "bars_waited": 0
+    },
+    "SUIUSD": {
+      "symbol": "SUIUSD",
+      "order_id": "PAPER-211529",
+      "limit_price": 0.9583,
+      "mid_price": 0.9584,
+      "dip_pct": 0.000104,
+      "spread_frac": 0.000209,
+      "bars_waited": 0
+    },
+    "XMRUSD": {
+      "symbol": "XMRUSD",
+      "order_id": "PAPER-211530",
+      "limit_price": 344.16,
+      "mid_price": 344.18,
+      "dip_pct": 5.8e-05,
+      "spread_frac": 0.000116,
+      "bars_waited": 0
+    },
+    "HYPEUSD": {
+      "symbol": "HYPEUSD",
+      "order_id": "PAPER-211531",
+      "limit_price": 44.65,
+      "mid_price": 44.66,
+      "dip_pct": 0.000224,
+      "spread_frac": 0.000448,
+      "bars_waited": 0
+    },
+    "FETUSD": {
+      "symbol": "FETUSD",
+      "order_id": "PAPER-211532",
+      "limit_price": 0.229,
+      "mid_price": 0.2291,
+      "dip_pct": 0.000436,
+      "spread_frac": 0.000873,
+      "bars_waited": 0
+    },
+    "ZECUSD": {
+      "symbol": "ZECUSD",
+      "order_id": "PAPER-211533",
+      "limit_price": 345.78,
+      "mid_price": 345.855,
+      "dip_pct": 0.000217,
+      "spread_frac": 0.000434,
+      "bars_waited": 0
+    },
+    "LINKUSD": {
+      "symbol": "LINKUSD",
+      "order_id": "PAPER-211534",
+      "limit_price": 9.25649,
+      "mid_price": 9.257855,
+      "dip_pct": 0.000147,
+      "spread_frac": 0.000295,
+      "bars_waited": 0
+    },
+    "ENAUSD": {
+      "symbol": "ENAUSD",
+      "order_id": "PAPER-211535",
+      "limit_price": 0.0992,
+      "mid_price": 0.09925,
+      "dip_pct": 0.000504,
+      "spread_frac": 0.001008,
+      "bars_waited": 0
+    },
+    "ONDOUSD": {
+      "symbol": "ONDOUSD",
+      "order_id": "PAPER-211536",
+      "limit_price": 0.25853,
+      "mid_price": 0.25861,
+      "dip_pct": 0.000309,
+      "spread_frac": 0.000619,
+      "bars_waited": 0
+    },
+    "ICPUSD": {
+      "symbol": "ICPUSD",
+      "order_id": "PAPER-211537",
+      "limit_price": 2.496,
+      "mid_price": 2.497,
+      "dip_pct": 0.0004,
+      "spread_frac": 0.000801,
+      "bars_waited": 0
+    },
+    "FARTCOINUSD": {
+      "symbol": "FARTCOINUSD",
+      "order_id": "PAPER-211538",
+      "limit_price": 0.206,
+      "mid_price": 0.20605,
+      "dip_pct": 0.000243,
+      "spread_frac": 0.000485,
+      "bars_waited": 0
+    },
+    "SENTUSD": {
+      "symbol": "SENTUSD",
+      "order_id": "PAPER-211539",
+      "limit_price": 0.016494,
+      "mid_price": 0.0165075,
+      "dip_pct": 0.000818,
+      "spread_frac": 0.001636,
+      "bars_waited": 0
+    },
+    "AAVEUSD": {
+      "symbol": "AAVEUSD",
+      "order_id": "PAPER-211540",
+      "limit_price": 105.39,
+      "mid_price": 105.405,
+      "dip_pct": 0.000142,
+      "spread_frac": 0.000285,
+      "bars_waited": 0
+    },
+    "RENDERUSD": {
+      "symbol": "RENDERUSD",
+      "order_id": "PAPER-211541",
+      "limit_price": 1.885,
+      "mid_price": 1.8855,
+      "dip_pct": 0.000265,
+      "spread_frac": 0.00053,
+      "bars_waited": 0
+    },
+    "TRIAUSD": {
+      "symbol": "TRIAUSD",
+      "order_id": "PAPER-211542",
+      "limit_price": 0.03061,
+      "mid_price": 0.03064,
+      "dip_pct": 0.000979,
+      "spread_frac": 0.001958,
+      "bars_waited": 0
+    },
+    "WIFUSD": {
+      "symbol": "WIFUSD",
+      "order_id": "PAPER-211543",
+      "limit_price": 0.1995,
+      "mid_price": 0.1996,
+      "dip_pct": 0.000501,
+      "spread_frac": 0.001002,
+      "bars_waited": 0
+    },
+    "PEPEUSD": {
+      "symbol": "PEPEUSD",
+      "order_id": "PAPER-211546",
+      "limit_price": 3.715e-06,
+      "mid_price": 3.7155e-06,
+      "dip_pct": 0.000135,
+      "spread_frac": 0.000269,
+      "bars_waited": 0
+    },
+    "PENGUUSD": {
+      "symbol": "PENGUUSD",
+      "order_id": "PAPER-211547",
+      "limit_price": 0.007154,
+      "mid_price": 0.007156,
+      "dip_pct": 0.000279,
+      "spread_frac": 0.000559,
+      "bars_waited": 0
+    },
+    "ALGOUSD": {
+      "symbol": "ALGOUSD",
+      "order_id": "PAPER-211548",
+      "limit_price": 0.11257,
+      "mid_price": 0.1126,
+      "dip_pct": 0.000266,
+      "spread_frac": 0.000533,
+      "bars_waited": 0
+    },
+    "WLDUSD": {
+      "symbol": "WLDUSD",
+      "order_id": "PAPER-211549",
+      "limit_price": 0.3051,
+      "mid_price": 0.30515,
+      "dip_pct": 0.000164,
+      "spread_frac": 0.000328,
+      "bars_waited": 0
+    },
+    "SPXUSD": {
+      "symbol": "SPXUSD",
+      "order_id": "PAPER-211550",
+      "limit_price": 0.3358,
+      "mid_price": 0.33595,
+      "dip_pct": 0.000446,
+      "spread_frac": 0.000893,
+      "bars_waited": 0
+    },
+    "GIGAUSD": {
+      "symbol": "GIGAUSD",
+      "order_id": "PAPER-211551",
+      "limit_price": 0.001912,
+      "mid_price": 0.001914,
+      "dip_pct": 0.001045,
+      "spread_frac": 0.00209,
+      "bars_waited": 0
+    },
+    "RAILSUSD": {
+      "symbol": "RAILSUSD",
+      "order_id": "PAPER-211552",
+      "limit_price": 0.1147,
+      "mid_price": 0.115,
+      "dip_pct": 0.002609,
+      "spread_frac": 0.005217,
+      "bars_waited": 0
+    },
+    "FLRUSD": {
+      "symbol": "FLRUSD",
+      "order_id": "PAPER-211553",
+      "limit_price": 0.0081,
+      "mid_price": 0.008105,
+      "dip_pct": 0.000617,
+      "spread_frac": 0.001234,
+      "bars_waited": 0
+    },
+    "VIRTUALUSD": {
+      "symbol": "VIRTUALUSD",
+      "order_id": "PAPER-211554",
+      "limit_price": 0.6894,
+      "mid_price": 0.6896,
+      "dip_pct": 0.00029,
+      "spread_frac": 0.00058,
+      "bars_waited": 0
+    },
+    "IDEXUSD": {
+      "symbol": "IDEXUSD",
+      "order_id": "PAPER-211555",
+      "limit_price": 0.00232,
+      "mid_price": 0.00234,
+      "dip_pct": 0.008547,
+      "spread_frac": 0.017094,
+      "bars_waited": 0
+    },
+    "RIZEUSD": {
+      "symbol": "RIZEUSD",
+      "order_id": "PAPER-211556",
+      "limit_price": 0.003832,
+      "mid_price": 0.0038485,
+      "dip_pct": 0.004287,
+      "spread_frac": 0.008575,
+      "bars_waited": 0
+    },
+    "MUSD": {
+      "symbol": "MUSD",
+      "order_id": "PAPER-211557",
+      "limit_price": 2.81109,
+      "mid_price": 2.813505,
+      "dip_pct": 0.000858,
+      "spread_frac": 0.001717,
+      "bars_waited": 0
+    },
+    "CFGUSD": {
+      "symbol": "CFGUSD",
+      "order_id": "PAPER-211558",
+      "limit_price": 0.2024,
+      "mid_price": 0.20255,
+      "dip_pct": 0.000741,
+      "spread_frac": 0.001481,
+      "bars_waited": 0
+    },
+    "ZBCNUSD": {
+      "symbol": "ZBCNUSD",
+      "order_id": "PAPER-211559",
+      "limit_price": 0.00264,
+      "mid_price": 0.002644,
+      "dip_pct": 0.001513,
+      "spread_frac": 0.003026,
+      "bars_waited": 0
+    },
+    "BTRUSD": {
+      "symbol": "BTRUSD",
+      "order_id": "PAPER-211560",
+      "limit_price": 0.03014,
+      "mid_price": 0.030365,
+      "dip_pct": 0.00741,
+      "spread_frac": 0.01482,
+      "bars_waited": 0
+    },
+    "SEIUSD": {
+      "symbol": "SEIUSD",
+      "order_id": "PAPER-211561",
+      "limit_price": 0.05606,
+      "mid_price": 0.05607,
+      "dip_pct": 0.000178,
+      "spread_frac": 0.000357,
+      "bars_waited": 0
+    },
+    "BONKUSD": {
+      "symbol": "BONKUSD",
+      "order_id": "PAPER-211563",
+      "limit_price": 6.086e-06,
+      "mid_price": 6.088e-06,
+      "dip_pct": 0.000329,
+      "spread_frac": 0.000657,
+      "bars_waited": 0
+    },
+    "POLUSD": {
+      "symbol": "POLUSD",
+      "order_id": "PAPER-211564",
+      "limit_price": 0.08526,
+      "mid_price": 0.085275,
+      "dip_pct": 0.000176,
+      "spread_frac": 0.000352,
+      "bars_waited": 0
+    },
+    "APTUSD": {
+      "symbol": "APTUSD",
+      "order_id": "PAPER-211565",
+      "limit_price": 0.8962,
+      "mid_price": 0.89635,
+      "dip_pct": 0.000167,
+      "spread_frac": 0.000335,
+      "bars_waited": 0
+    }
+  }
+}
