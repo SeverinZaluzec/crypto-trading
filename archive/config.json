@@ -1,0 +1,43 @@
+{
+  "shared": {
+    "parquet": "/home/severin/algo_trading/dataset.parquet",
+    "horizon": 30,
+    "cutoff": "2021-01-01",
+    "label": "label",
+    "max_trades_per_day": 10,
+    "top_n_markets": 15,
+    "results_dir": "/home/severin/algo_trading/results"
+  },
+  "lgbm_sweep": {
+    "max_train_rows": 400000,
+    "n_estimators": 1000,
+    "learning_rate": 0.05,
+    "num_leaves": 63,
+    "train_days": 120,
+    "test_days": 14
+  },
+  "fold_sweep": {
+    "seq_len": 120,
+    "epochs": 30
+  },
+  "batch_test": {
+    "fold_idx": 29,
+    "epochs": 8,
+    "horizons": [60, 90],
+    "seq_mults": [1, 2, 3]
+  },
+  "split_by_regime": {
+    "regime_bars": 480,
+    "bull_thresh": 0.01,
+    "bear_thresh": -0.01,
+    "min_rows": 10000,
+    "stats_label": "label"
+  },
+  "exit_sweep": {
+    "tp_multipliers": [1.0, 1.5, 2.0, 3.0],
+    "trail_pcts": [0.0, 0.5, 1.0]
+  },
+  "orchestrator": {
+    "skip_build": false
+  }
+}

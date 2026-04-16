@@ -1,0 +1,89 @@
+{
+  "open_positions": {
+    "ETHUSD": {
+      "entry_price": 2048.0,
+      "entry_time": "2026-03-26T18:08:03.176022+00:00",
+      "bars_since": 2,
+      "max_pnl": 0.0
+    },
+    "DOTUSD": {
+      "entry_price": 1.3194,
+      "entry_time": "2026-03-26T18:08:03.176022+00:00",
+      "bars_since": 2,
+      "max_pnl": 0.0006818956963850444
+    },
+    "SOLUSD": {
+      "entry_price": 86.54,
+      "entry_time": "2026-03-26T18:08:03.176022+00:00",
+      "bars_since": 2,
+      "max_pnl": 0.0
+    },
+    "LTCUSD": {
+      "entry_price": 54.29,
+      "entry_time": "2026-03-26T18:08:03.176022+00:00",
+      "bars_since": 2,
+      "max_pnl": 0.0
+    },
+    "XRPUSD": {
+      "entry_price": 1.34349,
+      "entry_time": "2026-03-26T18:08:03.176022+00:00",
+      "bars_since": 2,
+      "max_pnl": 0.0
+    },
+    "ADAUSD": {
+      "entry_price": 0.254245,
+      "entry_time": "2026-03-26T18:08:03.176022+00:00",
+      "bars_since": 2,
+      "max_pnl": 0.0
+    },
+    "LINKUSD": {
+      "entry_price": 8.86066,
+      "entry_time": "2026-03-26T18:08:03.176022+00:00",
+      "bars_since": 2,
+      "max_pnl": 0.0
+    },
+    "XLMUSD": {
+      "entry_price": 0.171669,
+      "entry_time": "2026-03-26T18:08:03.176022+00:00",
+      "bars_since": 2,
+      "max_pnl": 0.0
+    },
+    "ATOMUSD": {
+      "entry_price": 1.6882,
+      "entry_time": "2026-03-26T18:08:03.176022+00:00",
+      "bars_since": 2,
+      "max_pnl": 0.0
+    },
+    "ALGOUSD": {
+      "entry_price": 0.08388,
+      "entry_time": "2026-03-26T18:08:03.176022+00:00",
+      "bars_since": 2,
+      "max_pnl": 0.0
+    },
+    "AVAXUSD": {
+      "entry_price": 9.06,
+      "entry_time": "2026-03-26T18:08:03.176022+00:00",
+      "bars_since": 2,
+      "max_pnl": 0.0
+    },
+    "BCHUSD": {
+      "entry_price": 462.37,
+      "entry_time": "2026-03-26T18:08:03.176022+00:00",
+      "bars_since": 2,
+      "max_pnl": 0.0
+    },
+    "UNIUSD": {
+      "entry_price": 3.499,
+      "entry_time": "2026-03-26T18:08:03.176022+00:00",
+      "bars_since": 2,
+      "max_pnl": 0.0
+    },
+    "ENAUSD": {
+      "entry_price": 0.0969,
+      "entry_time": "2026-03-26T18:08:03.176022+00:00",
+      "bars_since": 2,
+      "max_pnl": 0.0
+    }
+  },
+  "last_retrain": "2026-03-26T18:07:42.500221+00:00"
+}
